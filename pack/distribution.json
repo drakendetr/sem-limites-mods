@@ -1353,14 +1353,25 @@
           }
         },
         {
-          "id": "mods/consolesmod-1.12.0.jar",
+          "id": "mods/consolesmod-1.13.0.jar",
           "name": "Consoles Mod",
           "type": "File",
           "artifact": {
-            "size": 459823095,
-            "MD5": "07632fe7bbc274ee52c0eceb4ab56121",
-            "url": "https://github.com/drakendetr/sem-limites-mods/releases/download/mods-v1/consolesmod-1.12.0.jar",
-            "path": "mods/consolesmod-1.12.0.jar"
+            "size": 2155112,
+            "MD5": "e69c44c58ec4af58aa613ddcccb9b4d4",
+            "url": "https://github.com/drakendetr/sem-limites-mods/releases/download/mods-v1/consolesmod-1.13.0.jar",
+            "path": "mods/consolesmod-1.13.0.jar"
+          }
+        },
+        {
+          "id": "mods/slenergia-forge-1.20.1-1.4.0.jar",
+          "name": "SL Energia",
+          "type": "File",
+          "artifact": {
+            "size": 163814,
+            "MD5": "aa1b509583e87131e33f5e46f22cd020",
+            "url": "https://github.com/drakendetr/sem-limites-mods/releases/download/mods-v1/slenergia-forge-1.20.1-1.4.0.jar",
+            "path": "mods/slenergia-forge-1.20.1-1.4.0.jar"
           }
         },
         {
