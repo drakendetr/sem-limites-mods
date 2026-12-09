@@ -103,9 +103,10 @@
               "artifact": {
                 "size": 4848917,
                 "MD5": "a653895344f94e59c864480cda1031d1",
-                "url": "http://localhost:8765/repo/lib/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-client.jar"
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-installer.jar"
               },
-              "subModules": []
+              "subModules": [],
+              "semlimitesGerado": true
             },
             {
               "id": "net.minecraft:client:1.20.1-20230612.114412:srg",
@@ -115,9 +116,10 @@
               "artifact": {
                 "size": 18842082,
                 "MD5": "8bfacfba4f54cda741019756165c5ecf",
-                "url": "http://localhost:8765/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar"
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-installer.jar"
               },
-              "subModules": []
+              "subModules": [],
+              "semlimitesGerado": true
             },
             {
               "id": "net.minecraft:client:1.20.1-20230612.114412:slim",
@@ -127,9 +129,10 @@
               "artifact": {
                 "size": 12592249,
                 "MD5": "28edebec7b5a007bc9961ee9bab4d764",
-                "url": "http://localhost:8765/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar"
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-installer.jar"
               },
-              "subModules": []
+              "subModules": [],
+              "semlimitesGerado": true
             },
             {
               "id": "net.minecraft:client:1.20.1-20230612.114412:extra",
@@ -139,9 +142,10 @@
               "artifact": {
                 "size": 10436626,
                 "MD5": "da6bb1a2c23108392fd6c103da40867c",
-                "url": "http://localhost:8765/repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar"
+                "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-installer.jar"
               },
-              "subModules": []
+              "subModules": [],
+              "semlimitesGerado": true
             },
             {
               "id": "cpw.mods:securejarhandler:2.1.10",

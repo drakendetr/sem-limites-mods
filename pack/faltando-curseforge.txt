@@ -15,10 +15,6 @@ broadcastcraft-0.6.3-all.jar
 GoldenAerotransport-3.3.1-1.20.1-model-fix.jar
 musicboxradio-1.20.1-forge-1.3.0-patched.jar
 
-## Arquivos do proprio Minecraft gerados pelo Forge (4) - NAO podem ser publicados
-Sao arquivos do Minecraft (codigo da Mojang) que o instalador do Forge cria em cada PC.
-Por licenca nao podem ir para um repositorio publico; o launcher tera que gera-los localmente.
-repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar
-repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar
-repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar
-repo/lib/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-client.jar
+## Arquivos do proprio Minecraft gerados pelo Forge (4)
+Resolvido: o launcher gera esses 4 arquivos no PC do jogador com o instalador oficial do Forge
+(marcados com "semlimitesGerado": true no distribution.json). Nao publicar esses arquivos.
