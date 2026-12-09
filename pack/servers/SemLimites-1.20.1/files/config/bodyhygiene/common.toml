@@ -1,0 +1,32 @@
+
+[player]
+	#Beneficial events
+	inRain = 1
+	inWater = 3
+	inUnderWater = 5
+	inShower = 5
+	inRainSoaping = 2
+	inWaterSoaping = 6
+	inUnderWaterSoaping = 10
+	inShowerSoaping = 20
+	#Disadvantage events
+	walking = 1
+	sprinting = 2
+	jump = 40
+	inWaterDirty = 8
+	inUnderwaterDirty = 18
+
+[hud]
+	#In Game HUD
+	barLevel = false
+	#Bar Level Position
+	barLevelX = 112
+	barLevelY = -15
+	#Bar Position
+	barX = 100
+	barY = -20
+
+[config]
+	#Add the default soaps
+	soapDefault = true
+

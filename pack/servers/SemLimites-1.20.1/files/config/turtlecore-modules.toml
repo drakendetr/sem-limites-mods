@@ -1,0 +1,40 @@
+# Startup additions to automatically detected mod requirements. Restart after editing.
+# False leaves automatic detection unchanged; it does not disable a mod requirement.
+# Common modules and combat policies must match on the server and its clients.
+# Developer tools do not select combat policies; enable those deliberately below.
+
+[common]
+lighting = false
+visual_effects = false
+animation = false
+combat = false
+status_effects = false
+social = false
+targeting = false
+spells = false
+passives = false
+attributes = false
+resources = false
+weapons = false
+enchantments = false
+developer_tools = false
+
+[client]
+lighting = false
+visual_effects = false
+animation = false
+
+[combat_policies]
+armor = false
+enchantment_protection = false
+damage_resistance = false
+magic_resistance = false
+accuracy = false
+critical_hits = false
+ranged_damage = false
+magic_damage = false
+elemental_damage = false
+healing = false
+drain = false
+effect_duration = false
+enchantment_scaling = false

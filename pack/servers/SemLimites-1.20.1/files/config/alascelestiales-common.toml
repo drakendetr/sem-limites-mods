@@ -1,0 +1,13 @@
+
+[alas]
+	#Cada cuantos ticks de vuelo se gasta 1 punto de durabilidad (20 ticks = 1 segundo).
+	#0 = las alas nunca se gastan al volar.
+	#Range: 0 ~ 72000
+	ticksPorPuntoDeDurabilidad = 20
+	#Velocidad de vuelo con W, en bloques por tick (0.9 = unos 16 bloques por segundo).
+	#Range: 0.2 ~ 3.0
+	velocidadCrucero = 0.9
+	#Velocidad con Ctrl + W (turbo), en bloques por tick (1.45 = unos 26 bloques por segundo).
+	#Range: 0.2 ~ 4.0
+	velocidadTurbo = 1.45
+

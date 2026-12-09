@@ -1,0 +1,40 @@
+02-Prehistoric Eclipsev0.9-BETA-TESTE-METADADOS.jar
+03-ObsidianAnimator_v1.0.0-TESTE-METADADOS.jar
+04-Hwyla-1.8.26-B41_1.12.2-TESTE-METADADOS.jar
+05-jei_1.12.2-4.22.0.1034-TESTE-METADADOS.jar
+1.16.5-1.20.1-Belroft-Motors-Mk-17.jar
+alascelestiales-1.2.0.jar
+berezka_api-1.2.9.7-forge-1.20.1.jar
+berezka_plugins_for_abandoned_city_buildings-1.1.0-forge-1.20.1.jar
+blocky_bikes-0.0.7-forge-1.20.1.jar
+broadcastcraft-0.6.3-all.jar
+cement-1.1.0-forge-1.20.1.jar
+clashcards-1.0.4-forge-1.20.1.jar
+doomsday_decoration-forge-1.20.1-1.2.2.jar
+doomsday_translations-1.0.7.jar
+DuckMoney-v1.2.0-forge-mc1.20.jar
+exposure_mail_and_news-neoforge-1.21.1-1.0.0.jar
+extragore-1.20.1-5.4.jar
+ftb-library-forge-2001.2.13.jar
+ftb-quests-forge-2001.4.22.jar
+ftb-teams-forge-2001.3.2.jar
+ftb-ultimine-forge-2001.1.8.jar
+GoldenAerotransport-3.3.1-1.20.1-model-fix.jar
+infinitystones-1.20.1-2.5.1.jar
+JurassiCraft-1.12.2-2.1.23.jar
+mizs_broom-1.0.4-forge-1.20.1.jar
+mob_grinding_utils-1.20.1-1.1.0.jar
+MRPhone 2 0.9.4 beta.jar
+musicboxradio-1.20.1-forge-1.3.0-patched.jar
+mystical_prehistory-1.4.0-forge-1.20.1.jar
+New-Cars-Pack-Mod-Forge-1.20.1.jar
+portablemobs-1.2.0-forge-mc1.20.jar
+timeout_fixes-1.20.1-1.0.0.jar
+wardrobe-1.0.3.1-forge-1.20.1.jar
+zaynens_paper_from_bamboo_mod_1.20.1.jar
+
+# Arquivos do proprio Minecraft (nao podem ir para repositorio publico):
+repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar
+repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-slim.jar
+repo/lib/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-extra.jar
+repo/lib/net/minecraftforge/forge/1.20.1-47.4.20/forge-1.20.1-47.4.20-client.jar

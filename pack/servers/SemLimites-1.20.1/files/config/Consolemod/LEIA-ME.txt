@@ -1,0 +1,26 @@
+CONSOLEMOD - Xbox 360 com Xenia
+
+1) Coloque seus jogos (.iso, .xex ou .zar) na pasta 'jogos' ou escolha o arquivo
+   de qualquer lugar pelo menu do DVD (Selecionar arquivo).
+2) Ligue o Xbox 360 (Cabo de Energia + botao de ligar), ligue o Cabo HDMI na TV
+   e deixe a saida HDMI em 'tela do videogame'. Coloque o DVD no leitor.
+3) Ao ligar o Xbox 360 toca a animacao de ligar e aparece o dashboard. Com um controle
+   do Xbox 360 na mao (sem fio: com Bateria e Chip), perto do videogame, aperte
+   BACKSPACE para entrar no modo de jogo. No dashboard, o botao A do controle (ou
+   Enter) abre o jogo do DVD (o item mostra o nome do DVD; sem DVD fica Open Tray).
+4) No dashboard: W A S D (ou setas) movem, Enter = botao A, B = botao B (voltar).
+   O direcional e os botoes A/B do controle fisico tambem funcionam.
+   No jogo: WASD = analogico esquerdo (sempre, com ou sem Shift/Caps Lock), Enter = A, B = B,
+   L = X, P = Y, Q/E = gatilhos, 1/3 = bumpers, Z = Back, X = Start,
+   setas = analogico direito, teclado numerico 8/2/4/6 = direcional (D-pad).
+   O Minecraft ignora teclado e mouse nesse modo. So o BACKSPACE sai (ESC nao faz nada).
+   F8 liga/desliga a imagem em tela cheia.
+   Dentro do dashboard: Game Library lista os jogos da pasta 'jogos' (Enter abre, sem precisar
+   de DVD), Recent mostra os ultimos jogos, Friends mostra os jogadores online.
+5) O controle remoto do WaterFrames controla o som do jogo: volume -, volume + e
+   mute mudam so o som do xenia.exe (mixer do Windows).
+
+O controle fisico (USB/Xbox/PlayStation) vai direto para o Xenia.
+Log do Xenia: xenia.log nesta pasta.
+Os jogos nao fazem parte do mod: use apenas jogos que voce possui.
+O Xenia e distribuido sob licenca BSD (veja xenia/LICENSE-Xenia.txt).

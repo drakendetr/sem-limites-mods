@@ -1,0 +1,8 @@
+{
+  "use_tianjin_metro_font": true,
+  "disable_filters": false,
+  "dynamic_texture_max_size": 2048,
+  "disable_dynamic_textures": false,
+  "disable_train_rendering": false,
+  "rotated_station_name": true
+}

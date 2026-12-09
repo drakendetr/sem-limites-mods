@@ -1,0 +1,246 @@
+#Number of Minecraft days between loot refreshes.
+#Set to 0 to completely disable loot respawning: once a container has been looted, it will never refill on its own again.
+#Range: 0 ~ 365
+lootRefreshDays = 0
+#Block IDs that can NOT be looted. Add a block's registry name here to globally turn off its looting capability for that block type.
+#Example: ["doomsday_decoration:atm", "doomsday_decoration:safe"]
+lootBlacklist = []
+#Whether players can actually sleep (right click) on the Doomsday Decoration beds.
+#If false, right-clicking them will not put the player to sleep, but can still set their respawn point (unless allowBedRespawn is also false).
+allowBedSleeping = true
+#Whether players actually respawn at a Doomsday Decoration bed they last used.
+#If false, players will never actually respawn there.
+allowBedRespawn = true
+#Whether trash cans (doomsday_decoration:trashcan, trashcan_2, trashcan_3, trashcan_4)
+#show a red "Delete Items" button in their GUI that permanently deletes everything inside them.
+#Deleting requires clicking the button twice (it asks for confirmation first).
+#If false, the button is hidden entirely and items in trash cans can not be deleted this way.
+trashcanDeleteEnabled = true
+#Whether safes (doomsday_decoration:safe) and the cash register / ATMs (doomsday_decoration:cashregister,
+#atm, atm_2) can have a password set on them. They all share this and the two safe options below.
+#If false, the password mechanic is fully disabled: the "Change Password" button is hidden,
+#and any safe that already had a password set now opens directly without asking for it.
+#The stored password itself is not erased, so re-enabling this later restores it.
+safePasswordEnabled = true
+#If true, a safe that currently has a password set can not be broken or destroyed by an explosion.
+#Safes / cash registers / ATMs without a password are unaffected and can always be broken normally.
+safePasswordIndestructible = false
+#Whether breaking a safe, cash register or ATM (doomsday_decoration:safe, cashregister, atm, atm_2) drops its contents loosely on the ground.
+#If false (default): the block drops as a single item carrying its full inventory and password in its NBT data
+#("+nbt"), and nothing spills out - placing that item back down restores everything exactly as it was.
+#If true: the block drops as a plain item with no NBT, and every item inside it spills out loosely instead,
+#the same way other Doomsday Decoration containers behave.
+safeDropsItemsOnBreak = false
+
+#Electricity / generator settings
+[electricity]
+	#Master switch for the whole electricity mechanic.
+	#If false: generators can still be switched on/off and still burn fuel, but they no longer power anything.
+	#Lights are never swapped automatically anymore - whichever variant you place stays exactly as placed forever.
+	electricityEnabled = true
+	#Items that can be used as generator fuel, as "itemId;mbValue;returnItemId" entries (semicolon-separated).
+	#itemId: the item that goes in the fuel slot.
+	#mbValue: how much fuel (in mb) is added per item consumed.
+	#returnItemId: what's left behind after the item is used up - leave empty ("") if nothing should be left behind.
+	#Default: a lava bucket gives 1000mb of fuel and leaves an empty bucket behind (the bucket is never lost).
+	#Example: ["minecraft:lava_bucket;1000.0;minecraft:bucket", "minecraft:coal;200.0;"]
+	generatorFuels = ["minecraft:lava_bucket;1000.0;minecraft:bucket"]
+
+	#generator: small portable generator
+	[electricity.generator]
+		#Radius (in blocks, cube in all directions) that this generator powers lights within.
+		#Range: 0 ~ 512
+		radius = 12
+		#Maximum fuel tank capacity, in mb.
+		#Range: 0.0 ~ 1000000.0
+		maxFuelMb = 1000.0
+		#Fuel consumption rate while running, in mb per second.
+		#Range: 0.0 ~ 10000.0
+		consumptionMbPerSecond = 0.2777
+		#Maximum number of MrCrayfish's Furniture Mod: Refurbished electrical appliances that can be
+		#wrench-connected directly to this generator. Set to 0 to disable MrCrayfish electricity
+		#connections entirely for this generator (it simply cannot be wrench-linked).
+		#Has no effect at all if MrCrayfish's Furniture Mod: Refurbished is not installed.
+		#Range: 0 ~ 4096
+		mrcrayfishMaxConnections = 16
+
+	#trailergenerator: trailer-mounted generator
+	[electricity.trailergenerator]
+		#Radius (in blocks, cube in all directions) that this generator powers lights within.
+		#Range: 0 ~ 512
+		radius = 24
+		#Maximum fuel tank capacity, in mb.
+		#Range: 0.0 ~ 1000000.0
+		maxFuelMb = 5000.0
+		#Fuel consumption rate while running, in mb per second.
+		#Range: 0.0 ~ 10000.0
+		consumptionMbPerSecond = 0.7166
+		#Maximum number of MrCrayfish's Furniture Mod: Refurbished electrical appliances that can be
+		#wrench-connected directly to this generator. Set to 0 to disable MrCrayfish electricity
+		#connections entirely for this generator (it simply cannot be wrench-linked).
+		#Has no effect at all if MrCrayfish's Furniture Mod: Refurbished is not installed.
+		#Range: 0 ~ 4096
+		mrcrayfishMaxConnections = 38
+
+	#fixedgenerator: large fixed installation generator
+	[electricity.fixedgenerator]
+		#Radius (in blocks, cube in all directions) that this generator powers lights within.
+		#Range: 0 ~ 512
+		radius = 79
+		#Maximum fuel tank capacity, in mb.
+		#Range: 0.0 ~ 1000000.0
+		maxFuelMb = 45000.0
+		#Fuel consumption rate while running, in mb per second.
+		#Range: 0.0 ~ 10000.0
+		consumptionMbPerSecond = 1.325
+		#Maximum number of MrCrayfish's Furniture Mod: Refurbished electrical appliances that can be
+		#wrench-connected directly to this generator. Set to 0 to disable MrCrayfish electricity
+		#connections entirely for this generator (it simply cannot be wrench-linked).
+		#Has no effect at all if MrCrayfish's Furniture Mod: Refurbished is not installed.
+		#Range: 0 ~ 4096
+		mrcrayfishMaxConnections = 128
+
+#Fluid/potion tank capacities (in mb) for the doomsday_decoration containers
+#that store a single liquid or potion instead of items (oildrum, oiltank, oiltank_2, bucket,
+#waterdispenser, glassware, beaker, bottle, bottle_2, cup, cup_2, coffee, jar, flask,
+#measuringbottle, trophy, teapot, kettle, gastank, hangingbottlerod, testtuberack 1-5).
+#A full vanilla bucket is 1000mb; a full potion bottle is treated as 250mb.
+[fluidContainers]
+	#Maximum fluid/potion capacity of doomsday_decoration:oildrum, in mb.
+	#Range: 0 ~ 10000000
+	oildrumCapacityMb = 10000
+	#Maximum fluid/potion capacity of doomsday_decoration:oiltank, in mb.
+	#Range: 0 ~ 10000000
+	oiltankCapacityMb = 2000
+	#Maximum fluid/potion capacity of doomsday_decoration:oiltank_2, in mb.
+	#Range: 0 ~ 10000000
+	oiltank2CapacityMb = 2000
+	#Maximum fluid/potion capacity of doomsday_decoration:bucket, in mb.
+	#Range: 0 ~ 10000000
+	bucketCapacityMb = 1000
+	#Maximum fluid/potion capacity of doomsday_decoration:waterdispenser, in mb.
+	#Range: 0 ~ 10000000
+	waterdispenserCapacityMb = 6000
+	#Maximum fluid/potion capacity of doomsday_decoration:glassware, in mb.
+	#Range: 0 ~ 10000000
+	glasswareCapacityMb = 750
+	#Maximum fluid/potion capacity of doomsday_decoration:beaker, in mb.
+	#Range: 0 ~ 10000000
+	beakerCapacityMb = 250
+	#Maximum fluid/potion capacity of doomsday_decoration:bottle, in mb.
+	#Range: 0 ~ 10000000
+	bottleCapacityMb = 1000
+	#Maximum fluid/potion capacity of doomsday_decoration:bottle_2, in mb.
+	#Range: 0 ~ 10000000
+	bottle2CapacityMb = 1000
+	#Maximum fluid/potion capacity of doomsday_decoration:cup, in mb.
+	#Range: 0 ~ 10000000
+	cupCapacityMb = 750
+	#Maximum fluid/potion capacity of doomsday_decoration:cup_2, in mb.
+	#Range: 0 ~ 10000000
+	cup2CapacityMb = 500
+	#Maximum fluid/potion capacity of doomsday_decoration:coffee, in mb.
+	#Range: 0 ~ 10000000
+	coffeeCapacityMb = 250
+	#Maximum fluid/potion capacity of doomsday_decoration:jar, in mb.
+	#Range: 0 ~ 10000000
+	jarCapacityMb = 500
+	#Maximum fluid/potion capacity of doomsday_decoration:flask, in mb.
+	#Range: 0 ~ 10000000
+	flaskCapacityMb = 250
+	#Maximum fluid/potion capacity of doomsday_decoration:measuringbottle, in mb.
+	#Range: 0 ~ 10000000
+	measuringbottleCapacityMb = 250
+	#Maximum fluid/potion capacity of doomsday_decoration:trophy, in mb.
+	#Range: 0 ~ 10000000
+	trophyCapacityMb = 500
+	#Maximum fluid/potion capacity of doomsday_decoration:teapot, in mb.
+	#Range: 0 ~ 10000000
+	teapotCapacityMb = 500
+	#Maximum fluid/potion capacity of doomsday_decoration:kettle, in mb.
+	#Range: 0 ~ 10000000
+	kettleCapacityMb = 750
+	#Maximum fluid/potion capacity of doomsday_decoration:gastank, in mb.
+	#Range: 0 ~ 10000000
+	gastankCapacityMb = 1500
+	#Maximum fluid/potion capacity of doomsday_decoration:hangingbottlerod, in mb.
+	#Range: 0 ~ 10000000
+	hangingbottlerodCapacityMb = 250
+	#Maximum fluid/potion capacity of doomsday_decoration:testtuberack, in mb.
+	#Range: 0 ~ 10000000
+	testtuberackCapacityMb = 300
+	#Maximum fluid/potion capacity of doomsday_decoration:testtuberack_2, in mb.
+	#Range: 0 ~ 10000000
+	testtuberack2CapacityMb = 300
+	#Maximum fluid/potion capacity of doomsday_decoration:testtuberack_3, in mb.
+	#Range: 0 ~ 10000000
+	testtuberack3CapacityMb = 400
+	#Maximum fluid/potion capacity of doomsday_decoration:testtuberack_4, in mb.
+	#Range: 0 ~ 10000000
+	testtuberack4CapacityMb = 500
+	#Maximum fluid/potion capacity of doomsday_decoration:testtuberack_5, in mb.
+	#Range: 0 ~ 10000000
+	testtuberack5CapacityMb = 300
+
+#Calendar (doomsday_decoration:calendar, calendar_2) settings
+#The date shown on the calendar is this start date + the current world day (vanilla "/time query day").
+#On world day 0 the calendar shows exactly the start date below.
+[calendar]
+	#Start year (the year shown on world day 0).
+	#Range: 1 ~ 9999
+	startYear = 1900
+	#Start month, 1-12.
+	#Range: 1 ~ 12
+	startMonth = 1
+	#Start day of the month, 1-31. If it exceeds the length of the start month, the last day of that month is used.
+	#Range: 1 ~ 31
+	startDay = 1
+
+#Radio (doomsday_decoration:radio, wireless) settings
+[radio]
+	#Turns the whole radio mechanic on or off.
+	#When false, right clicking a radio does nothing and no automatic messages are generated.
+	enabled = true
+	#Maximum number of characters of a radio message (applies to player and automatic messages).
+	#Longer texts are cut. Messages already stored in the world are cut when they are shown.
+	#Range: 1 ~ 1024
+	maxMessageLength = 192
+	#Automatic radio messages. Add as many entries as you like, one quoted string per message.
+	#Entry format: "key=value; key=value; ...; text=<message>"   ('text=' must be the LAST key, the message may contain ';' and '=')
+	#
+	#Keys:
+	#  mode    once | repeat   (required)
+	#            once   = appears one time per world: the first time a player is online (i.e. when the world is created)
+	#            repeat = keeps appearing again and again during the whole life of the world
+	#  freq    MHz range the message may appear on, e.g. 64-108 or 94.5-100 (default 64-108). A single value works too.
+	#  chance  (once only) chance in percent that the message appears at all, 0-100 (default 100)
+	#  count   (once only) how many copies appear, each on a different random frequency of the range (default 1)
+	#  days    (repeat only) in-game days; a new message appears after a random time inside this range, e.g. 7-40 (default 7-40)
+	#  max     (repeat only) maximum number of messages this entry may ever create in the world, 0 = unlimited (default 0)
+	#
+	#If a message lands on a frequency that already has a message, the old one is overwritten.
+	#
+	#Tags inside the text are replaced when the message is created:
+	#  [locate/structure/<id>]   coordinates of the nearest structure, e.g. [locate/structure/minecraft:village_plains]
+	#  [locate/biome/<id>]       coordinates of the nearest biome,     e.g. [locate/biome/minecraft:cherry_grove]
+	#  A '#' in front of the id means a tag, e.g. [locate/structure/#minecraft:village]
+	#  The search starts at a random online player (like the /locate command). If nothing is found (or nobody is
+	#  online) the message is simply skipped this time. Note: searches run on the server thread, like /locate.
+	#
+	#Entries that can't be read are ignored and reported in the log.
+	autoMessages = ["mode=repeat; days=7-40; freq=64-108; max=0; text=Just a reminder that our stash is at [locate/structure/minecraft:buried_treasure]", "mode=repeat; days=18-60; freq=72-104; max=0; text=I found a mansion! Get over here quick, [locate/structure/minecraft:mansion]", "mode=repeat; days=5-20; freq=70-107; max=0; text=We need workers in our village, [locate/structure/minecraft:village_plains]", "mode=once; chance=100; freq=94-100; count=2; text=If anyone needs it, there's a ruined nether portal at, [locate/structure/minecraft:ruined_portal]"]
+
+#Mirror (doomsday_decoration:mirror) settings
+[mirror]
+	#Turns the mirror GUI on or off.
+	#When true, right clicking a mirror opens a full screen mirror showing your own character (with armor) that you can rotate, move and zoom.
+	#When false, right clicking a mirror does nothing.
+	enabled = true
+
+#Speaker (doomsday_decoration:speaker) settings
+[speaker]
+	#Turns the speaker GUI on or off.
+	#When true, right clicking a speaker opens a GUI with a music disc slot and a play/stop button.
+	#When false, right clicking a speaker does nothing (a disc that is already inside keeps stopping playback correctly when the block is broken).
+	enabled = true
+

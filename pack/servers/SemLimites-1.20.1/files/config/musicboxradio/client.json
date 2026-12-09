@@ -1,0 +1,5 @@
+{
+  "_comment": "Set streamingEnabled to false to mute all internet radio on this client, for example while recording or streaming.",
+  "streamingEnabled": true,
+  "masterVolume": 1.0
+}

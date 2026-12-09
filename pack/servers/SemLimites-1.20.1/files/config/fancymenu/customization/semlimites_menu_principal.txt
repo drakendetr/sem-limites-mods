@@ -1,0 +1,325 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1765238400000
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+}
+
+menu_background {
+  background_type = image
+  image_path = [source:local]/config/fancymenu/assets/semlimites/fundo.png
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity = 0.015
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = sl_painel_esquerdo
+  source = [source:local]/config/fancymenu/assets/semlimites/painel_esquerdo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 230
+  height = 3000
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+element {
+  element_type = image
+  instance_identifier = sl_logo
+  source = [source:local]/config/fancymenu/assets/semlimites/logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = mid-left
+  x = 24
+  y = -119
+  width = 44
+  height = 44
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+element {
+  element_type = image
+  instance_identifier = sl_titulo
+  source = [source:local]/config/fancymenu/assets/semlimites/titulo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = mid-left
+  x = 24
+  y = -68
+  width = 150
+  height = 28
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+element {
+  element_type = image
+  instance_identifier = sl_cartao_jogador
+  source = [source:local]/config/fancymenu/assets/semlimites/cartao_jogador.png
+  repeat_texture = false
+  nine_slice_texture = false
+  anchor_point = mid-right
+  x = -144
+  y = -85
+  width = 120
+  height = 170
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+element {
+  element_type = fancymenu_customization_player_entity
+  instance_identifier = sl_boneco_jogador
+  copy_client_player = true
+  scale = 50
+  showname = true
+  head_follows_mouse = true
+  body_follows_mouse = true
+  parrot = false
+  is_baby = false
+  crouching = false
+  anchor_point = mid-right
+  x = -99
+  y = -44
+  width = 30
+  height = 90
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = sl_botao_servidor
+  label = §lServidor SL
+  description = Entrar direto no servidor da série Sem Limites
+  button_element_executable_block_identifier = sl_bloco_servidor
+  [executable_action_instance:sl_acao_servidor][action_type:joinserver] = localhost:25565
+  [executable_block:sl_bloco_servidor][type:generic] = [executables:sl_acao_servidor;]
+  backgroundnormal = [source:local]/config/fancymenu/assets/semlimites/botao_destaque.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/semlimites/botao_destaque_hover.png
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  anchor_point = mid-left
+  x = 24
+  y = -28
+  width = 150
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/semlimites/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/semlimites/botao_hover.png
+  anchor_point = mid-left
+  x = 24
+  y = -4
+  width = 150
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/semlimites/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/semlimites/botao_hover.png
+  anchor_point = mid-left
+  x = 24
+  y = 20
+  width = 150
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = forge_titlescreen_mods_button
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/semlimites/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/semlimites/botao_hover.png
+  anchor_point = mid-left
+  x = 24
+  y = 44
+  width = 150
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/semlimites/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/semlimites/botao_hover.png
+  anchor_point = mid-left
+  x = 24
+  y = 68
+  width = 150
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/semlimites/botao.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/semlimites/botao_sair_hover.png
+  anchor_point = mid-left
+  x = 24
+  y = 92
+  width = 150
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376322
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 378350
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 378349
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 378351
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 377350
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 376350
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604322
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 628322
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 652322
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 604346
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 628346
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 652346
+  is_hidden = true
+}
+

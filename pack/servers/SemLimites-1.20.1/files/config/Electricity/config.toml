@@ -1,0 +1,6 @@
+
+#Electricity Client Configuration
+[client]
+	#If true, wire previews snap to the exact insulator positions.
+	previewSnapping = false
+
