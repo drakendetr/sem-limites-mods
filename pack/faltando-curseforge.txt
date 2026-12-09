@@ -1,10 +1,7 @@
-# Mods ainda sem link online (11)
+# Mods ainda sem link online (8)
 
-## Autor bloqueou download por launchers (4) - arquivo | pagina
-clashcards-1.0.4-forge-1.20.1.jar | https://www.curseforge.com/minecraft/mc-mods/clash-of-cards/files/7188508
+## Autor bloqueou download por launchers (1) - arquivo | pagina
 JurassiCraft-1.12.2-2.1.23.jar | https://www.curseforge.com/minecraft/mc-mods/jurassicraft/files/3496769
-MRPhone 2 0.9.4 beta.jar | https://www.curseforge.com/minecraft/mc-mods/mikasrevs-phone-2/files/9038864
-New-Cars-Pack-Mod-Forge-1.20.1.jar | https://www.curseforge.com/minecraft/mc-mods/new-cars/files/6918070
 
 ## Nao encontrados no CurseForge (arquivo modificado ou de outro site) (7)
 02-Prehistoric Eclipsev0.9-BETA-TESTE-METADADOS.jar
@@ -18,3 +15,7 @@ musicboxradio-1.20.1-forge-1.3.0-patched.jar
 ## Arquivos do proprio Minecraft gerados pelo Forge (4)
 Resolvido: o launcher gera esses 4 arquivos no PC do jogador com o instalador oficial do Forge
 (marcados com "semlimitesGerado": true no distribution.json). Nao publicar esses arquivos.
+
+## Retirados do pack (decisao do Ink, 09/12/2026)
+Clash of Cards, MikasRevs Phone 2 e New Cars: o autor bloqueou download por launchers.
+Os .jar ficaram guardados em "Modpack Sem Limitesmods-retirados\".

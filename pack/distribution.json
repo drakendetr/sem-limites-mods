@@ -1265,17 +1265,6 @@
           }
         },
         {
-          "id": "mods/clashcards-1.0.4-forge-1.20.1.jar",
-          "name": "Clash Of Cards",
-          "type": "File",
-          "artifact": {
-            "size": 2104289,
-            "MD5": "92084cf8a9516929f5e4e705cff2cd4d",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/clashcards-1.0.4-forge-1.20.1.jar",
-            "path": "mods/clashcards-1.0.4-forge-1.20.1.jar"
-          }
-        },
-        {
           "id": "mods/cloth-config-11.1.136-forge.jar",
           "name": "Cloth Config v10 API",
           "type": "File",
@@ -3729,17 +3718,6 @@
           }
         },
         {
-          "id": "mods/MRPhone 2 0.9.4 beta.jar",
-          "name": "MikasRevs Phone 2",
-          "type": "File",
-          "artifact": {
-            "size": 39776093,
-            "MD5": "4d978a9af4562da37ddce149cc171d1a",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/MRPhone%202%200.9.4%20beta.jar",
-            "path": "mods/MRPhone 2 0.9.4 beta.jar"
-          }
-        },
-        {
           "id": "mods/MTR-forge-4.0.5+1.20.1.jar",
           "name": "Minecraft Transit Railway",
           "type": "File",
@@ -3869,17 +3847,6 @@
             "MD5": "cd6c3480c519bc6d5f7532bc5c21820b",
             "url": "https://cdn.modrinth.com/data/fPetb5Kh/versions/eRSDvCjN/NaturesCompass-1.20.1-1.12.0-forge.jar",
             "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar"
-          }
-        },
-        {
-          "id": "mods/New-Cars-Pack-Mod-Forge-1.20.1.jar",
-          "name": "Immersive Vehicles (MTS/IV) - New Cars By XCEV",
-          "type": "File",
-          "artifact": {
-            "size": 194329783,
-            "MD5": "0ba4f62b6ddd237a5e4bebf2534eb188",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/New-Cars-Pack-Mod-Forge-1.20.1.jar",
-            "path": "mods/New-Cars-Pack-Mod-Forge-1.20.1.jar"
           }
         },
         {
