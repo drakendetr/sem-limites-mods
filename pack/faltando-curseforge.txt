@@ -18,4 +18,4 @@ Resolvido: o launcher gera esses 4 arquivos no PC do jogador com o instalador of
 
 ## Retirados do pack (decisao do Ink, 09/12/2026)
 Clash of Cards, MikasRevs Phone 2 e New Cars: o autor bloqueou download por launchers.
-Os .jar ficaram guardados em "Modpack Sem Limitesmods-retirados\".
+Os .jar ficaram guardados em "Modpack Sem Limites\mods-retirados\".
