@@ -519,7 +519,7 @@
           "artifact": {
             "size": 28413520,
             "MD5": "f87ab29d1d989a1fd5f2b8eee1143531",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/1.16.5-1.20.1-Belroft-Motors-Mk-17.jar",
+            "url": "https://edge.forgecdn.net/files/9634/511/1.16.5-1.20.1-Belroft-Motors-Mk-17.jar",
             "path": "mods/1.16.5-1.20.1-Belroft-Motors-Mk-17.jar"
           }
         },
@@ -618,7 +618,7 @@
           "artifact": {
             "size": 2627021,
             "MD5": "2a95198adb2b2a50f0621bb2de098af1",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/alascelestiales-1.2.0.jar",
+            "url": "https://edge.forgecdn.net/files/9022/146/alascelestiales-1.2.0.jar",
             "path": "mods/alascelestiales-1.2.0.jar"
           }
         },
@@ -849,7 +849,7 @@
           "artifact": {
             "size": 172782,
             "MD5": "302c9a35e1acbce714ab594cf5d43c45",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/berezka_api-1.2.9.7-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/9243/504/berezka_api-1.2.9.7-forge-1.20.1.jar",
             "path": "mods/berezka_api-1.2.9.7-forge-1.20.1.jar"
           }
         },
@@ -860,7 +860,7 @@
           "artifact": {
             "size": 13752,
             "MD5": "68fbf638b122022d6b9b5928c1538267",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/berezka_plugins_for_abandoned_city_buildings-1.1.0-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/7571/77/berezka_plugins_for_abandoned_city_buildings-1.1.0-forge-1.20.1.jar",
             "path": "mods/berezka_plugins_for_abandoned_city_buildings-1.1.0-forge-1.20.1.jar"
           }
         },
@@ -915,7 +915,7 @@
           "artifact": {
             "size": 26694767,
             "MD5": "9e63fbfa4bc40f6a42a36ba84bc88b17",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/blocky_bikes-0.0.7-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/7885/60/blocky_bikes-0.0.7-forge-1.20.1.jar",
             "path": "mods/blocky_bikes-0.0.7-forge-1.20.1.jar"
           }
         },
@@ -1190,7 +1190,7 @@
           "artifact": {
             "size": 1576238,
             "MD5": "64ffca86816c02088a4f99a0a6f6ef28",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/cement-1.1.0-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/6453/703/cement-1.1.0-forge-1.20.1.jar",
             "path": "mods/cement-1.1.0-forge-1.20.1.jar"
           }
         },
@@ -1674,7 +1674,7 @@
           "artifact": {
             "size": 6528702,
             "MD5": "84cd47d5810df4a0faaaee72551320be",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/doomsday_decoration-forge-1.20.1-1.2.2.jar",
+            "url": "https://edge.forgecdn.net/files/9603/286/doomsday_decoration-forge-1.20.1-1.2.2.jar",
             "path": "mods/doomsday_decoration-forge-1.20.1-1.2.2.jar"
           }
         },
@@ -1696,7 +1696,7 @@
           "artifact": {
             "size": 77882,
             "MD5": "11b7c6ffe2cbb3d5303106d56ccd3fc7",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/doomsday_translations-1.0.7.jar",
+            "url": "https://edge.forgecdn.net/files/7341/247/doomsday_translations-1.0.7.jar",
             "path": "mods/doomsday_translations-1.0.7.jar"
           }
         },
@@ -1718,7 +1718,7 @@
           "artifact": {
             "size": 141426,
             "MD5": "98dde6dcceb7b4c01ea435397fa3fce7",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/DuckMoney-v1.2.0-forge-mc1.20.jar",
+            "url": "https://edge.forgecdn.net/files/6667/968/DuckMoney-v1.2.0-forge-mc1.20.jar",
             "path": "mods/DuckMoney-v1.2.0-forge-mc1.20.jar"
           }
         },
@@ -1982,7 +1982,7 @@
           "artifact": {
             "size": 190966,
             "MD5": "1c28152a711db817cbca0fa4c8179f3a",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/exposure_mail_and_news-neoforge-1.21.1-1.0.0.jar",
+            "url": "https://edge.forgecdn.net/files/9324/372/exposure_mail_and_news-neoforge-1.21.1-1.0.0.jar",
             "path": "mods/exposure_mail_and_news-neoforge-1.21.1-1.0.0.jar"
           }
         },
@@ -2004,7 +2004,7 @@
           "artifact": {
             "size": 1306381,
             "MD5": "ffe09bd8d569957c7cb3eb0f841bba61",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/extragore-1.20.1-5.4.jar",
+            "url": "https://edge.forgecdn.net/files/9428/69/extragore-1.20.1-5.4.jar",
             "path": "mods/extragore-1.20.1-5.4.jar"
           }
         },
@@ -2323,7 +2323,7 @@
           "artifact": {
             "size": 780558,
             "MD5": "9de2c76938392445e735a98b352da9d4",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/ftb-library-forge-2001.2.13.jar",
+            "url": "https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar",
             "path": "mods/ftb-library-forge-2001.2.13.jar"
           }
         },
@@ -2334,7 +2334,7 @@
           "artifact": {
             "size": 1255469,
             "MD5": "a05a49243da4a2505413d74e13102b16",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/ftb-quests-forge-2001.4.22.jar",
+            "url": "https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar",
             "path": "mods/ftb-quests-forge-2001.4.22.jar"
           }
         },
@@ -2345,7 +2345,7 @@
           "artifact": {
             "size": 252579,
             "MD5": "1c547d6f1b22f461f84c5fb79067b0ec",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/ftb-teams-forge-2001.3.2.jar",
+            "url": "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar",
             "path": "mods/ftb-teams-forge-2001.3.2.jar"
           }
         },
@@ -2356,7 +2356,7 @@
           "artifact": {
             "size": 129653,
             "MD5": "a96e4705c8ce3bcac03608153ecceb05",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/ftb-ultimine-forge-2001.1.8.jar",
+            "url": "https://edge.forgecdn.net/files/7880/472/ftb-ultimine-forge-2001.1.8.jar",
             "path": "mods/ftb-ultimine-forge-2001.1.8.jar"
           }
         },
@@ -2686,7 +2686,7 @@
           "artifact": {
             "size": 4139269,
             "MD5": "e30af918dc5a02dc0f1ffc3385a47cf6",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/infinitystones-1.20.1-2.5.1.jar",
+            "url": "https://edge.forgecdn.net/files/9350/615/infinitystones-1.20.1-2.5.1.jar",
             "path": "mods/infinitystones-1.20.1-2.5.1.jar"
           }
         },
@@ -3500,7 +3500,7 @@
           "artifact": {
             "size": 109205,
             "MD5": "0257f34683c02f3b6d782abc9ac78604",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/mizs_broom-1.0.4-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/6416/219/mizs_broom-1.0.4-forge-1.20.1.jar",
             "path": "mods/mizs_broom-1.0.4-forge-1.20.1.jar"
           }
         },
@@ -3610,7 +3610,7 @@
           "artifact": {
             "size": 1357176,
             "MD5": "74fface69f2b44f862366c29b3b35f55",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/mob_grinding_utils-1.20.1-1.1.0.jar",
+            "url": "https://edge.forgecdn.net/files/5131/447/mob_grinding_utils-1.20.1-1.1.0.jar",
             "path": "mods/mob_grinding_utils-1.20.1-1.1.0.jar"
           }
         },
@@ -3819,7 +3819,7 @@
           "artifact": {
             "size": 58601404,
             "MD5": "6df83ab2ab90d8aad0d899efd327e6ba",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/mystical_prehistory-1.4.0-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/7820/152/mystical_prehistory-1.4.0-forge-1.20.1.jar",
             "path": "mods/mystical_prehistory-1.4.0-forge-1.20.1.jar"
           }
         },
@@ -4182,7 +4182,7 @@
           "artifact": {
             "size": 95595,
             "MD5": "17616b9a58ad25942c4cb87b077d73f9",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/portablemobs-1.2.0-forge-mc1.20.jar",
+            "url": "https://edge.forgecdn.net/files/4719/266/portablemobs-1.2.0-forge-mc1.20.jar",
             "path": "mods/portablemobs-1.2.0-forge-mc1.20.jar"
           }
         },
@@ -5040,7 +5040,7 @@
           "artifact": {
             "size": 10209,
             "MD5": "a23bcbf8d525155000e592ddbb15521e",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/timeout_fixes-1.20.1-1.0.0.jar",
+            "url": "https://edge.forgecdn.net/files/4844/272/timeout_fixes-1.20.1-1.0.0.jar",
             "path": "mods/timeout_fixes-1.20.1-1.0.0.jar"
           }
         },
@@ -5315,7 +5315,7 @@
           "artifact": {
             "size": 873200,
             "MD5": "d718d3921d2df475c701d4e941fc5837",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/wardrobe-1.0.3.1-forge-1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/5409/881/wardrobe-1.0.3.1-forge-1.20.1.jar",
             "path": "mods/wardrobe-1.0.3.1-forge-1.20.1.jar"
           }
         },
@@ -5480,7 +5480,7 @@
           "artifact": {
             "size": 5492,
             "MD5": "26cf5e60e9d9edc315017fee51f54ffe",
-            "url": "http://localhost:8765/servers/SemLimites-1.20.1/forgemods/required/zaynens_paper_from_bamboo_mod_1.20.1.jar",
+            "url": "https://edge.forgecdn.net/files/4844/593/zaynens_paper_from_bamboo_mod_1.20.1.jar",
             "path": "mods/zaynens_paper_from_bamboo_mod_1.20.1.jar"
           }
         },
